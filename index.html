@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Quiz</title>
+</head>
+
+<body>
+    <h1 id="score-text">Score: 0</h1>
+
+    <form action="" id="question1">
+        <h2>Question 1</h2>
+        <p>What is 5 + 6?</p>
+        <input type="number" id="question1-input">
+        <input type="button" value="Submit" onclick="checkQuestionOne()">   
+    </form>
+
+    <form action="" id="question2" class="hidden"> 
+        <h2>Question 2</h2>
+        <p>Which is the best Baldur's Gate?</p>
+        <select name="" id="question3-input" onchange="checkQuestion3()">
+            <option value="1">Baldur's Gate 1</option>
+            <option value="2">Baldur's Gate 2</option>
+            <option value="3">Baldur's Gate 3</option>
+        </select>
+    </form>
+
+     <p id="result"></p>
+    <script src="code.js"></script>
+</body>
+
+</html>
